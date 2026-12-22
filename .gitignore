@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+assets/library/*.png
+assets/library/*.mov
+assets/library/manifest.json
+*.mp4
