@@ -1,0 +1,7 @@
+interface:
+  display_name: "视频剪辑配图"
+  short_description: "自动剪片、烧字幕、插图片"
+  default_prompt: "使用 $video-auto-edit 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
